@@ -1,1 +1,1 @@
-Welcome to the ProjectAndWorkspaceManagement wiki!
+[moved](https://github.com/tshrpl/ProjectAndWorkspaceManagement/wiki/0-root)
